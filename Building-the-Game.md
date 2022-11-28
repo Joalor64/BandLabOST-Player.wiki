@@ -1,0 +1,22 @@
+# Building the Game
+If you want to compile the game yourself, here's how.
+
+## Installing Haxe and Libraries
+First of all, install Haxe (USE 4.2.5) and HaxeFlixel:
+
+* [Haxe](https://haxe.org/download/version/4.2.5/)
+* [HaxeFlixel](https://haxeflixel.com/documentation/install-haxeflixel/)
+
+Then, in Command Prompt or Powershell, run the following commands:
+
+```
+haxelib install flixel
+haxelib install flixel-addons
+haxelib install flixel-ui
+haxelib install flixel-tools
+haxelib install polymod
+```
+
+## Yeah
+You can just continue from here.
+ 
