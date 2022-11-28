@@ -17,6 +17,6 @@ haxelib install flixel-tools
 haxelib install polymod
 ```
 
-## Yeah
-You can just continue from here.
+## Yeah.
+You can basically just continue from here.
  
