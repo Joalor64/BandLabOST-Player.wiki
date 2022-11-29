@@ -2,9 +2,9 @@
 If you want to compile the game yourself, here's how.
 
 ## Installing Haxe and Libraries
-First of all, install Haxe (USE 4.2.5) and HaxeFlixel:
+First of all, install Haxe (USE 4.2.4) and HaxeFlixel:
 
-* [Haxe](https://haxe.org/download/version/4.2.5/)
+* [Haxe](https://haxe.org/download/version/4.2.4/)
 * [HaxeFlixel](https://haxeflixel.com/documentation/install-haxeflixel/)
 
 Then, in Command Prompt or Powershell, run the following commands:
