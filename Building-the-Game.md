@@ -10,7 +10,7 @@ First of all, install Haxe (USE 4.2.4) and HaxeFlixel:
 Then, in Command Prompt or Powershell, run the following commands:
 
 ```
-haxelib install flixel
+haxelib --never install flixel
 haxelib install flixel-addons
 haxelib install flixel-ui
 haxelib install flixel-tools
