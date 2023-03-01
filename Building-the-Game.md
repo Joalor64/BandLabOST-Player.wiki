@@ -14,7 +14,8 @@ haxelib --never install flixel
 haxelib install flixel-addons
 haxelib install flixel-ui
 haxelib install flixel-tools
-haxelib install polymod
+haxelib install hscript
+haxelib git polymod-joalor64 https://github.com/Joalor64GH/polymod-joalor64
 ```
 
 ## Yeah.
